@@ -1,0 +1,137 @@
+2026-01-30 16:33:13,421 [INFO] ======================================================================
+2026-01-30 16:33:13,437 [INFO] QUIZMASTER PRO TEST SESSION - 20260130_163313
+2026-01-30 16:33:13,437 [INFO] ======================================================================
+2026-01-30 16:33:13,680 [INFO] ====== WebDriver manager ======
+2026-01-30 16:33:14,474 [INFO] Get LATEST chromedriver version for google-chrome
+2026-01-30 16:33:15,433 [INFO] About to download new driver from https://chromedriver.storage.googleapis.com/114.0.5735.90/chromedriver_win32.zip
+2026-01-30 16:33:16,155 [INFO] Driver downloading response is 200
+2026-01-30 16:33:17,748 [INFO] Get LATEST chromedriver version for google-chrome
+2026-01-30 16:33:18,972 [INFO] Get LATEST chromedriver version for google-chrome
+2026-01-30 16:33:20,105 [INFO] Driver has been saved in cache [C:\Users\danda\.wdm\drivers\chromedriver\win64\114.0.5735.90]
+2026-01-30 16:33:25,019 [WARNING] Auto-download failed: Message: session not created: This version of ChromeDriver only supports Chrome version 114
+Current browser version is 143.0.7499.193 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Backtrace:
+	GetHandleVerifier [0x0058A813+48355]
+	(No symbol) [0x0051C4B1]
+	(No symbol) [0x00425358]
+	(No symbol) [0x004461AC]
+	(No symbol) [0x00441EF3]
+	(No symbol) [0x00440579]
+	(No symbol) [0x00470C55]
+	(No symbol) [0x0047093C]
+	(No symbol) [0x0046A536]
+	(No symbol) [0x004482DC]
+	(No symbol) [0x004493DD]
+	GetHandleVerifier [0x007EAABD+2539405]
+	GetHandleVerifier [0x0082A78F+2800735]
+	GetHandleVerifier [0x0082456C+2775612]
+	GetHandleVerifier [0x006151E0+616112]
+	(No symbol) [0x00525F8C]
+	(No symbol) [0x00522328]
+	(No symbol) [0x0052240B]
+	(No symbol) [0x00514FF7]
+	BaseThreadInitThunk [0x75D77BA9+25]
+	RtlInitializeExceptionChain [0x776EC0CB+107]
+	RtlClearBits [0x776EC04F+191]
+. Trying local Chrome...
+2026-01-30 16:33:27,386 [INFO] ✅ WebDriver initialized successfully
+2026-01-30 16:33:27,387 [INFO] Opening: file:///C:\Users\danda\Desktop\quiz-application\quiz-application\index.html
+2026-01-30 16:33:30,252 [INFO] 📸 Screenshot captured: Navigate to Quiz
+2026-01-30 16:33:30,252 [INFO] ✅ 01. Navigate to Quiz: Page loaded successfully. Title: 'QuizMaster Pro'
+2026-01-30 16:33:31,645 [INFO] 📸 Screenshot captured: Verify Landing Page
+2026-01-30 16:33:31,645 [INFO] ✅ 02. Verify Landing Page: All elements present
+2026-01-30 16:33:34,829 [INFO] 📸 Screenshot captured: quiz_configuration
+2026-01-30 16:33:35,051 [INFO] 📸 Screenshot captured: Configure Quiz
+2026-01-30 16:33:35,055 [INFO] ✅ 03. Configure Quiz: Category: Programming, Difficulty: Medium, Questions: 5
+2026-01-30 16:33:46,467 [INFO] 📸 Screenshot captured: Start Quiz
+2026-01-30 16:33:46,467 [ERROR] ⚠️ 04. Start Quiz: Failed to start quiz: Message: element not interactable
+  (Session info: chrome=143.0.7499.193); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff603f488d5
+	0x7ff603f48930
+	0x7ff603d21465
+	0x7ff603d7af66
+	0x7ff603d6ce7f
+	0x7ff603da1fda
+	0x7ff603d6c746
+	0x7ff603dcac97
+	0x7ff603d6ac29
+	0x7ff603d6ba93
+	0x7ff604260620
+	0x7ff60425af60
+	0x7ff6042796c6
+	0x7ff603f65dd4
+	0x7ff603f6ed7c
+	0x7ff603f51ff4
+	0x7ff603f521a5
+	0x7ff603f37ed2
+	0x7ffa71db257d
+	0x7ffa72b6af08
+
+2026-01-30 16:33:50,057 [INFO] 📸 Screenshot captured: Verify Quiz Interface
+2026-01-30 16:33:50,059 [INFO] ✅ 05. Verify Quiz Interface: All interface elements working
+2026-01-30 16:33:51,062 [INFO] Answering question 1/5
+2026-01-30 16:34:01,564 [INFO] 📸 Screenshot captured: Answer Questions
+2026-01-30 16:34:01,565 [ERROR] ⚠️ 06. Answer Questions: Failed to answer questions: Message: element not interactable
+  (Session info: chrome=143.0.7499.193); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff603f488d5
+	0x7ff603f48930
+	0x7ff603d21465
+	0x7ff603d7af66
+	0x7ff603d6ce7f
+	0x7ff603da1fda
+	0x7ff603d6c746
+	0x7ff603dcac97
+	0x7ff603d6ac29
+	0x7ff603d6ba93
+	0x7ff604260620
+	0x7ff60425af60
+	0x7ff6042796c6
+	0x7ff603f65dd4
+	0x7ff603f6ed7c
+	0x7ff603f51ff4
+	0x7ff603f521a5
+	0x7ff603f37ed2
+	0x7ffa71db257d
+	0x7ffa72b6af08
+
+2026-01-30 16:34:13,011 [INFO] 📸 Screenshot captured: Submit Quiz
+2026-01-30 16:34:13,012 [ERROR] ⚠️ 07. Submit Quiz: Submission failed: Message: element not interactable
+  (Session info: chrome=143.0.7499.193); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff603f488d5
+	0x7ff603f48930
+	0x7ff603d21465
+	0x7ff603d7af66
+	0x7ff603d6ce7f
+	0x7ff603da1fda
+	0x7ff603d6c746
+	0x7ff603dcac97
+	0x7ff603d6ac29
+	0x7ff603d6ba93
+	0x7ff604260620
+	0x7ff60425af60
+	0x7ff6042796c6
+	0x7ff603f65dd4
+	0x7ff603f6ed7c
+	0x7ff603f51ff4
+	0x7ff603f521a5
+	0x7ff603f37ed2
+	0x7ffa71db257d
+	0x7ffa72b6af08
+
+2026-01-30 16:34:14,339 [INFO] 📸 Screenshot captured: Verify Results Analysis
+2026-01-30 16:34:14,339 [ERROR] ⚠️ 08. Verify Results Analysis: Results verification failed: name 'elements_to_check' is not defined
+2026-01-30 16:34:16,819 [INFO] 📸 Screenshot captured: responsive_mobile
+2026-01-30 16:34:18,320 [INFO] 📸 Screenshot captured: responsive_tablet
+2026-01-30 16:34:19,818 [INFO] 📸 Screenshot captured: responsive_desktop small
+2026-01-30 16:34:21,354 [INFO] 📸 Screenshot captured: responsive_desktop medium
+2026-01-30 16:34:23,246 [INFO] 📸 Screenshot captured: responsive_desktop large
+2026-01-30 16:34:24,025 [INFO] 📸 Screenshot captured: Test Responsive Design
+2026-01-30 16:34:24,040 [INFO] ✅ 09. Test Responsive Design: Tested 5 screen sizes: Mobile: ✓, Tablet: ✓, Desktop Small: ✓, Desktop Medium: ✓, Desktop Large: ✓
+2026-01-30 16:34:24,549 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/83687eef8a6fd4f8d167ca285dd301c3

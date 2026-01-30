@@ -1,0 +1,11 @@
+2026-01-30 15:08:11,317 - INFO - ============================================================
+2026-01-30 15:08:11,319 - INFO - STARTING QUIZ APPLICATION TEST AUTOMATION
+2026-01-30 15:08:11,319 - INFO - ============================================================
+2026-01-30 15:08:11,320 - INFO - Test Started: 2026-01-30 15:08:11
+2026-01-30 15:08:11,320 - INFO - ====== WebDriver manager ======
+2026-01-30 15:08:12,021 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-30 15:08:13,166 - INFO - About to download new driver from https://chromedriver.storage.googleapis.com/114.0.5735.90/chromedriver_win32.zip
+2026-01-30 15:08:13,991 - INFO - Driver downloading response is 200
+2026-01-30 15:08:14,974 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-30 15:08:16,162 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-30 15:08:17,276 - INFO - Driver has been saved in cache [C:\Users\danda\.wdm\drivers\chromedriver\win64\114.0.5735.90]

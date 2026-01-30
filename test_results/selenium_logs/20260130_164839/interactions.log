@@ -1,0 +1,35 @@
+2026-01-30 16:48:52,289 - 16:48:52.288 - NAVIGATE                                            Opening file:///C:\Users\danda\Desktop\quiz-application\quiz-application\index.html
+2026-01-30 16:48:55,315 - 16:48:55.315 - SCREENSHOT                                          Open Quiz Application -> open_quiz_application_164854_697.png
+2026-01-30 16:48:56,449 - 16:48:56.347 - SELECT               '                            General Knowledge
+    ...' Programming
+2026-01-30 16:48:56,870 - 16:48:56.837 - CLICK                'Medium...'                    Medium difficulty
+2026-01-30 16:48:57,616 - 16:48:57.581 - SET_VALUE            tag:input                      5 questions
+2026-01-30 16:48:58,247 - 16:48:58.247 - SCREENSHOT                                          Configure Quiz Settings -> configure_quiz_settings_164857_657.png
+2026-01-30 16:48:59,340 - 16:48:59.285 - CLICK                'Start Quiz...'                Start Quiz
+2026-01-30 16:49:01,581 - 16:49:01.580 - VERIFY                                              Quiz started: Q1: What is the output of 2 + '2' in JavaScript?...
+2026-01-30 16:49:02,262 - 16:49:02.262 - SCREENSHOT                                          Start Quiz -> start_quiz_164901_581.png
+2026-01-30 16:49:03,439 - 16:49:03.384 - VERIFY               '27s...'                       Initial: 27s
+2026-01-30 16:49:06,571 - 16:49:06.508 - VERIFY               '30s...'                       Updated: 30s
+2026-01-30 16:49:07,276 - 16:49:07.275 - SCREENSHOT                                          Verify Timer Functionality -> verify_timer_functionality_164906_572.png
+2026-01-30 16:49:08,451 - 16:49:08.413 - CLICK                'Application Programming Interface...' Q1: Application Programming Interface
+2026-01-30 16:49:09,757 - 16:49:09.756 - SCREENSHOT                                          question_1_answered -> question_1_answered_164909_079.png
+2026-01-30 16:49:09,884 - 16:49:09.840 - CLICK                'Next <i class="fas fa-arrow-right"></i>...' Next question
+2026-01-30 16:49:11,211 - 16:49:11.166 - CLICK                'Hyper Text Markup Language...' Q2: Hyper Text Markup Language
+2026-01-30 16:49:11,934 - 16:49:11.844 - CLICK                'Next <i class="fas fa-arrow-right"></i>...' Next question
+2026-01-30 16:49:13,250 - 16:49:13.207 - CLICK                'Queue...'                     Q3: Queue
+2026-01-30 16:49:13,884 - 16:49:13.884 - VERIFY                                              Answered 3/5 questions
+2026-01-30 16:49:14,646 - 16:49:14.645 - SCREENSHOT                                          Answer All Questions -> answer_all_questions_164913_885.png
+2026-01-30 16:49:15,798 - 16:49:15.737 - CLICK                'Submit Quiz...'               Submit Quiz
+2026-01-30 16:49:19,377 - 16:49:19.338 - VERIFY               '40%...'                       Score: 40%
+2026-01-30 16:49:20,079 - 16:49:20.079 - SCREENSHOT                                          Submit Quiz -> submit_quiz_164919_377.png
+2026-01-30 16:49:21,240 - 16:49:21.163 - VERIFY               '2...'                         Correct count
+2026-01-30 16:49:21,370 - 16:49:21.291 - VERIFY               '3...'                         Incorrect count
+2026-01-30 16:49:21,504 - 16:49:21.457 - VERIFY               '15s...'                       Total time
+2026-01-30 16:49:21,619 - 16:49:21.585 - VERIFY               tag:canvas                     Performance chart
+2026-01-30 16:49:21,693 - 16:49:21.664 - VERIFY               tag:canvas                     Time chart
+2026-01-30 16:49:21,842 - 16:49:21.783 - VERIFY               'Q1: What is the output of 2 + '2' in JavaScript?
+Y...' Question analysis
+2026-01-30 16:49:21,983 - 16:49:21.983 - RESULTS                                             Correct: 2, Incorrect: 3
+2026-01-30 16:49:22,589 - 16:49:22.589 - SCREENSHOT                                          Verify Results Analysis -> verify_results_analysis_164921_983.png
+2026-01-30 16:49:24,466 - 16:49:24.466 - RESIZE                                              Mobile (375x667)
+2026-01-30 16:49:25,805 - 16:49:25.805 - SCREENSHOT                                          Test Responsive Design_ERROR -> test_responsive_design_error_164925_564.png

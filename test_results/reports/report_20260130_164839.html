@@ -1,0 +1,189 @@
+
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Quiz Test Report - 20260130_164839</title>
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+                    .header { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; }
+                    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 20px; }
+                    .stat-card { background: white; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+                    .stat-card.pass { border-top: 4px solid #4CAF50; }
+                    .stat-card.fail { border-top: 4px solid #F44336; }
+                    .stat-card.error { border-top: 4px solid #FF9800; }
+                    .stat-card.total { border-top: 4px solid #2196F3; }
+                    .stat-number { font-size: 2.5em; font-weight: bold; }
+                    .steps { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+                    .step { padding: 10px; margin: 5px 0; border-left: 4px solid #ccc; }
+                    .step.pass { border-color: #4CAF50; background: #e8f5e9; }
+                    .step.fail { border-color: #F44336; background: #ffebee; }
+                    .step.error { border-color: #FF9800; background: #fff3e0; }
+                    .screenshots { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px; }
+                    .screenshot { border: 1px solid #ddd; border-radius: 5px; overflow: hidden; }
+                    .screenshot img { width: 100%; height: 200px; object-fit: cover; }
+                    .logs { background: #2d2d2d; color: #f1f1f1; padding: 15px; border-radius: 5px; font-family: monospace; font-size: 12px; overflow-x: auto; }
+                    .log-entry { margin: 2px 0; }
+                </style>
+            </head>
+            <body>
+                <div class="header">
+                    <h1>🎯 QuizMaster Pro Test Report</h1>
+                    <p>Session: 20260130_164839 | Generated: 2026-01-30 16:49:28</p>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-card total">
+                        <div class="stat-number">8</div>
+                        <div>Total Steps</div>
+                    </div>
+                    <div class="stat-card pass">
+                        <div class="stat-number">7</div>
+                        <div>Passed</div>
+                    </div>
+                    <div class="stat-card fail">
+                        <div class="stat-number">1</div>
+                        <div>Failed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">87.5%</div>
+                        <div>Success Rate</div>
+                    </div>
+                </div>
+                
+                <div class="steps">
+                    <h2>Test Steps</h2>
+            
+                    <div class="step pass">
+                        <strong>Step 1: Open Quiz Application</strong>
+                        <span style="float: right;">3.03s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 2: Configure Quiz Settings</strong>
+                        <span style="float: right;">1.93s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 3: Start Quiz</strong>
+                        <span style="float: right;">3.01s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 4: Verify Timer Functionality</strong>
+                        <span style="float: right;">4.01s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 5: Answer All Questions</strong>
+                        <span style="float: right;">6.37s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 6: Submit Quiz</strong>
+                        <span style="float: right;">4.43s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step pass">
+                        <strong>Step 7: Verify Results Analysis</strong>
+                        <span style="float: right;">1.51s</span>
+                        <div>Status: <strong>PASS</strong></div>
+                        
+                    </div>
+                
+                    <div class="step fail">
+                        <strong>Step 8: Test Responsive Design</strong>
+                        <span style="float: right;">1.93s</span>
+                        <div>Status: <strong>FAIL</strong></div>
+                        <div style="color: #d32f2f;">Error: Results not visible on Mobile</div>
+                    </div>
+                
+                    </div>
+                    <div class="steps">
+                        <h2>Screenshots</h2>
+                        <div class="screenshots">
+                
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\open_quiz_application_164854_697.png" alt="Open Quiz Application">
+                            <div style="padding: 10px;">
+                                <strong>Open Quiz Application</strong><br>
+                                <small>16:48:55</small>
+                            </div>
+                        </div>
+                    
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\configure_quiz_settings_164857_657.png" alt="Configure Quiz Settings">
+                            <div style="padding: 10px;">
+                                <strong>Configure Quiz Settings</strong><br>
+                                <small>16:48:58</small>
+                            </div>
+                        </div>
+                    
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\start_quiz_164901_581.png" alt="Start Quiz">
+                            <div style="padding: 10px;">
+                                <strong>Start Quiz</strong><br>
+                                <small>16:49:02</small>
+                            </div>
+                        </div>
+                    
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\verify_timer_functionality_164906_572.png" alt="Verify Timer Functionality">
+                            <div style="padding: 10px;">
+                                <strong>Verify Timer Functionality</strong><br>
+                                <small>16:49:07</small>
+                            </div>
+                        </div>
+                    
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\question_1_answered_164909_079.png" alt="question_1_answered">
+                            <div style="padding: 10px;">
+                                <strong>question_1_answered</strong><br>
+                                <small>16:49:09</small>
+                            </div>
+                        </div>
+                    
+                        <div class="screenshot">
+                            <img src="screenshots\20260130_164839\answer_all_questions_164913_885.png" alt="Answer All Questions">
+                            <div style="padding: 10px;">
+                                <strong>Answer All Questions</strong><br>
+                                <small>16:49:14</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="steps">
+                        <h2>Interaction Logs (Last 20 entries)</h2>
+                        <div class="logs">
+                <div class="log-entry">16:49:09.756 - SCREENSHOT                                          question_1_answered -> question_1_answered_164909_079.png</div><div class="log-entry">16:49:09.840 - CLICK                'Next <i class="fas fa-arrow-right"></i>...' Next question</div><div class="log-entry">16:49:11.166 - CLICK                'Hyper Text Markup Language...' Q2: Hyper Text Markup Language</div><div class="log-entry">16:49:11.844 - CLICK                'Next <i class="fas fa-arrow-right"></i>...' Next question</div><div class="log-entry">16:49:13.207 - CLICK                'Queue...'                     Q3: Queue</div><div class="log-entry">16:49:13.884 - VERIFY                                              Answered 3/5 questions</div><div class="log-entry">16:49:14.645 - SCREENSHOT                                          Answer All Questions -> answer_all_questions_164913_885.png</div><div class="log-entry">16:49:15.737 - CLICK                'Submit Quiz...'               Submit Quiz</div><div class="log-entry">16:49:19.338 - VERIFY               '40%...'                       Score: 40%</div><div class="log-entry">16:49:20.079 - SCREENSHOT                                          Submit Quiz -> submit_quiz_164919_377.png</div><div class="log-entry">16:49:21.163 - VERIFY               '2...'                         Correct count</div><div class="log-entry">16:49:21.291 - VERIFY               '3...'                         Incorrect count</div><div class="log-entry">16:49:21.457 - VERIFY               '15s...'                       Total time</div><div class="log-entry">16:49:21.585 - VERIFY               tag:canvas                     Performance chart</div><div class="log-entry">16:49:21.664 - VERIFY               tag:canvas                     Time chart</div><div class="log-entry">16:49:21.783 - VERIFY               'Q1: What is the output of 2 + '2' in JavaScript?
+Y...' Question analysis</div><div class="log-entry">16:49:21.983 - RESULTS                                             Correct: 2, Incorrect: 3</div><div class="log-entry">16:49:22.589 - SCREENSHOT                                          Verify Results Analysis -> verify_results_analysis_164921_983.png</div><div class="log-entry">16:49:24.466 - RESIZE                                              Mobile (375x667)</div><div class="log-entry">16:49:25.805 - SCREENSHOT                                          Test Responsive Design_ERROR -> test_responsive_design_error_164925_564.png</div></div></div>
+                <div class="steps">
+                    <h2>Test Artifacts</h2>
+                    <ul>
+                        <li><strong>Screenshots:</strong> test_results\screenshots\20260130_164839 (9 files)</li>
+                        <li><strong>Screen Recording:</strong> test_results\videos\recording_20260130_164839.avi</li>
+                        <li><strong>Execution Log:</strong> test_results\logs\execution_20260130_164839.log</li>
+                        <li><strong>Error Log:</strong> test_results\logs\errors_20260130_164839.log</li>
+                        <li><strong>Selenium Logs:</strong> test_results\selenium_logs\20260130_164839</li>
+                        <li><strong>Interaction Log:</strong> test_results\selenium_logs\20260130_164839\interactions.log</li>
+                    </ul>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px; color: #666; font-size: 0.9em;">
+                    <p>Generated by QuizMaster Pro Test Automation v1.2.0</p>
+                    <p>Total test duration: 26.22 seconds</p>
+                </div>
+            </body>
+            </html>
+            

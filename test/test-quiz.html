@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Test Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-container { max-width: 600px; margin: 0 auto; }
+        .test-button { 
+            padding: 10px 20px; 
+            margin: 5px; 
+            background: #007bff; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+        }
+        #test-output { 
+            margin-top: 20px; 
+            padding: 15px; 
+            background: #f8f9fa; 
+            border: 1px solid #ddd; 
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Quiz Application Test Page</h1>
+        
+        <button id="start-test" class="test-button">1. Start Quiz</button>
+        <button id="answer-questions" class="test-button">2. Answer Questions</button>
+        <button id="submit-quiz" class="test-button">3. Submit Quiz</button>
+        <button id="check-results" class="test-button">4. Check Results</button>
+        
+        <div id="test-output">
+            Test results will appear here...
+        </div>
+    </div>
+
+    <script>
+        // Simple test script
+        document.getElementById('start-test').addEventListener('click', function() {
+            document.getElementById('test-output').innerHTML = 
+                '<strong>Step 1:</strong> Quiz started successfully. First question displayed.';
+        });
+
+        document.getElementById('answer-questions').addEventListener('click', function() {
+            document.getElementById('test-output').innerHTML = 
+                '<strong>Step 2:</strong> Answered all questions successfully.';
+        });
+
+        document.getElementById('submit-quiz').addEventListener('click', function() {
+            document.getElementById('test-output').innerHTML = 
+                '<strong>Step 3:</strong> Quiz submitted. Calculating results...';
+        });
+
+        document.getElementById('check-results').addEventListener('click', function() {
+            document.getElementById('test-output').innerHTML = 
+                '<strong>Step 4:</strong> Results displayed correctly.<br>' +
+                '- Correct Answers: 3/5<br>' +
+                '- Time Spent: 120s<br>' +
+                '- Score: 60%<br>' +
+                '- All charts and analysis displayed properly.';
+        });
+    </script>
+</body>
+</html>

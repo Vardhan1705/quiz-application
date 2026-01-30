@@ -1,0 +1,47 @@
+2026-01-30 18:57:07,938 - 18:57:07.938 - NAVIGATE                                            Opening file:///C:\Users\danda\Desktop\quiz-application\quiz-application\index.html
+2026-01-30 18:57:10,319 - 18:57:10.319 - VERIFY                                              Page loaded: QuizMaster Pro
+2026-01-30 18:57:10,526 - 18:57:10.526 - SCREENSHOT                                          Saved: open_quiz_185710.png
+2026-01-30 18:57:11,664 - 18:57:11.664 - SELECT               Programming                    Category: Programming
+2026-01-30 18:57:11,773 - 18:57:11.772 - CLICK                Medium                         Difficulty: Medium
+2026-01-30 18:57:12,298 - 18:57:12.298 - SET                  5 questions                    Questions: 5
+2026-01-30 18:57:12,483 - 18:57:12.483 - SCREENSHOT                                          Saved: configure_quiz_185712.png
+2026-01-30 18:57:13,594 - 18:57:13.594 - CLICK                Start Quiz                     Start Quiz
+2026-01-30 18:57:15,640 - 18:57:15.640 - VERIFY                                              Question: Q1: Which language is known as the language of the...
+2026-01-30 18:57:15,912 - 18:57:15.912 - SCREENSHOT                                          Saved: start_quiz_185715.png
+2026-01-30 18:57:16,953 - 18:57:16.953 - VERIFY               27s                            Timer: 27s
+2026-01-30 18:57:18,966 - 18:57:18.966 - VERIFY               25s                            Timer: 25s
+2026-01-30 18:57:19,262 - 18:57:19.262 - SCREENSHOT                                          Saved: verify_timer_185718.png
+2026-01-30 18:57:20,288 - 18:57:20.287 - QUESTION                                            Question 1/5
+2026-01-30 18:57:20,367 - 18:57:20.367 - ANSWER               Option 1                       Selected option
+2026-01-30 18:57:20,997 - 18:57:20.997 - NAVIGATE                                            Next question
+2026-01-30 18:57:22,018 - 18:57:22.018 - QUESTION                                            Question 2/5
+2026-01-30 18:57:22,097 - 18:57:22.097 - ANSWER               Option 1                       Selected option
+2026-01-30 18:57:22,681 - 18:57:22.681 - NAVIGATE                                            Next question
+2026-01-30 18:57:23,725 - 18:57:23.725 - QUESTION                                            Question 3/5
+2026-01-30 18:57:23,805 - 18:57:23.805 - ANSWER               Option 1                       Selected option
+2026-01-30 18:57:24,381 - 18:57:24.381 - NAVIGATE                                            Next question
+2026-01-30 18:57:25,402 - 18:57:25.402 - QUESTION                                            Question 4/5
+2026-01-30 18:57:25,480 - 18:57:25.480 - ANSWER               Option 1                       Selected option
+2026-01-30 18:57:26,096 - 18:57:26.096 - NAVIGATE                                            Next question
+2026-01-30 18:57:27,118 - 18:57:27.118 - QUESTION                                            Question 5/5
+2026-01-30 18:57:27,208 - 18:57:27.207 - ANSWER               Option 1                       Selected option
+2026-01-30 18:57:27,738 - 18:57:27.738 - COMPLETE                                            Answered 5/5 questions
+2026-01-30 18:57:27,988 - 18:57:27.988 - SCREENSHOT                                          Saved: answer_questions_185727.png
+2026-01-30 18:57:29,155 - 18:57:29.155 - CLICK                Submit                         Submit Quiz
+2026-01-30 18:57:32,353 - 18:57:32.353 - VERIFY               40%                            Score: 40%
+2026-01-30 18:57:32,573 - 18:57:32.573 - SCREENSHOT                                          Saved: submit_quiz_185732.png
+2026-01-30 18:57:33,605 - 18:57:33.605 - VERIFY                                              Correct count
+2026-01-30 18:57:33,627 - 18:57:33.627 - VERIFY                                              Incorrect count
+2026-01-30 18:57:33,669 - 18:57:33.668 - VERIFY                                              Total time
+2026-01-30 18:57:33,690 - 18:57:33.690 - VERIFY                                              Performance chart
+2026-01-30 18:57:33,712 - 18:57:33.710 - VERIFY                                              Time chart
+2026-01-30 18:57:33,731 - 18:57:33.731 - VERIFY                                              Question analysis
+2026-01-30 18:57:33,766 - 18:57:33.766 - RESULTS                                             Correct: 2, Incorrect: 3
+2026-01-30 18:57:33,993 - 18:57:33.993 - SCREENSHOT                                          Saved: verify_results_185733.png
+2026-01-30 18:57:35,476 - 18:57:35.476 - RESIZE                                              Mobile (375x667)
+2026-01-30 18:57:36,602 - 18:57:36.602 - SCREENSHOT                                          Saved: responsive_mobile_185736.png
+2026-01-30 18:57:36,990 - 18:57:36.990 - RESIZE                                              Tablet (768x1024)
+2026-01-30 18:57:38,111 - 18:57:38.111 - SCREENSHOT                                          Saved: responsive_tablet_185738.png
+2026-01-30 18:57:38,497 - 18:57:38.497 - RESIZE                                              Desktop (1366x768)
+2026-01-30 18:57:39,671 - 18:57:39.671 - SCREENSHOT                                          Saved: responsive_desktop_185739.png
+2026-01-30 18:57:40,257 - 18:57:40.257 - SCREENSHOT                                          Saved: test_responsive_185740.png

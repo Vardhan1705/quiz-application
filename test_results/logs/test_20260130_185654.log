@@ -1,0 +1,84 @@
+18:56:54 [INFO] ============================================================
+18:56:54 [INFO] QUIZ TEST STARTED - 20260130_185654
+18:56:54 [INFO] ============================================================
+18:56:54 [INFO] ====== WebDriver manager ======
+18:56:55 [INFO] Get LATEST chromedriver version for google-chrome
+18:56:56 [INFO] About to download new driver from https://chromedriver.storage.googleapis.com/114.0.5735.90/chromedriver_win32.zip
+18:56:56 [INFO] Driver downloading response is 200
+18:56:57 [INFO] Get LATEST chromedriver version for google-chrome
+18:56:58 [INFO] Get LATEST chromedriver version for google-chrome
+18:56:59 [INFO] Driver has been saved in cache [C:\Users\danda\.wdm\drivers\chromedriver\win64\114.0.5735.90]
+18:57:07 [INFO] ✅ WebDriver initialized
+18:57:07 [INFO] 🎥 Screen recording started: test_results\videos\recording_20260130_185654.avi
+18:57:07 [INFO] ▶️  Step 1: Open Quiz
+18:57:07 [INFO] 18:57:07.938 - NAVIGATE                                            Opening file:///C:\Users\danda\Desktop\quiz-application\quiz-application\index.html
+18:57:10 [INFO] 18:57:10.319 - VERIFY                                              Page loaded: QuizMaster Pro
+18:57:10 [INFO] Captured 1 console messages
+18:57:10 [INFO] 18:57:10.526 - SCREENSHOT                                          Saved: open_quiz_185710.png
+18:57:10 [INFO] ✅ Step 1 completed in 2.38s
+18:57:11 [INFO] ▶️  Step 2: Configure Quiz
+18:57:11 [INFO] 18:57:11.664 - SELECT               Programming                    Category: Programming
+18:57:11 [INFO] 18:57:11.772 - CLICK                Medium                         Difficulty: Medium
+18:57:12 [INFO] 18:57:12.298 - SET                  5 questions                    Questions: 5
+18:57:12 [INFO] Captured 1 console messages
+18:57:12 [INFO] 18:57:12.483 - SCREENSHOT                                          Saved: configure_quiz_185712.png
+18:57:12 [INFO] ✅ Step 2 completed in 0.77s
+18:57:13 [INFO] ▶️  Step 3: Start Quiz
+18:57:13 [INFO] 18:57:13.594 - CLICK                Start Quiz                     Start Quiz
+18:57:15 [INFO] 18:57:15.640 - VERIFY                                              Question: Q1: Which language is known as the language of the...
+18:57:15 [INFO] Captured 1 console messages
+18:57:15 [INFO] 18:57:15.912 - SCREENSHOT                                          Saved: start_quiz_185715.png
+18:57:15 [INFO] ✅ Step 3 completed in 2.16s
+18:57:16 [INFO] ▶️  Step 4: Verify Timer
+18:57:16 [INFO] 18:57:16.953 - VERIFY               27s                            Timer: 27s
+18:57:18 [INFO] 18:57:18.966 - VERIFY               25s                            Timer: 25s
+18:57:18 [INFO] Captured 1 console messages
+18:57:19 [INFO] 18:57:19.262 - SCREENSHOT                                          Saved: verify_timer_185718.png
+18:57:19 [INFO] ✅ Step 4 completed in 2.04s
+18:57:20 [INFO] ▶️  Step 5: Answer Questions
+18:57:20 [INFO] 18:57:20.287 - QUESTION                                            Question 1/5
+18:57:20 [INFO] 18:57:20.367 - ANSWER               Option 1                       Selected option
+18:57:20 [INFO] 18:57:20.997 - NAVIGATE                                            Next question
+18:57:22 [INFO] 18:57:22.018 - QUESTION                                            Question 2/5
+18:57:22 [INFO] 18:57:22.097 - ANSWER               Option 1                       Selected option
+18:57:22 [INFO] 18:57:22.681 - NAVIGATE                                            Next question
+18:57:23 [INFO] 18:57:23.725 - QUESTION                                            Question 3/5
+18:57:23 [INFO] 18:57:23.805 - ANSWER               Option 1                       Selected option
+18:57:24 [INFO] 18:57:24.381 - NAVIGATE                                            Next question
+18:57:25 [INFO] 18:57:25.402 - QUESTION                                            Question 4/5
+18:57:25 [INFO] 18:57:25.480 - ANSWER               Option 1                       Selected option
+18:57:26 [INFO] 18:57:26.096 - NAVIGATE                                            Next question
+18:57:27 [INFO] 18:57:27.118 - QUESTION                                            Question 5/5
+18:57:27 [INFO] 18:57:27.207 - ANSWER               Option 1                       Selected option
+18:57:27 [INFO] 18:57:27.738 - COMPLETE                                            Answered 5/5 questions
+18:57:27 [INFO] Captured 1 console messages
+18:57:27 [INFO] 18:57:27.988 - SCREENSHOT                                          Saved: answer_questions_185727.png
+18:57:27 [INFO] ✅ Step 5 completed in 7.47s
+18:57:28 [INFO] ▶️  Step 6: Submit Quiz
+18:57:29 [INFO] 18:57:29.155 - CLICK                Submit                         Submit Quiz
+18:57:32 [INFO] 18:57:32.353 - VERIFY               40%                            Score: 40%
+18:57:32 [INFO] Captured 1 console messages
+18:57:32 [INFO] 18:57:32.573 - SCREENSHOT                                          Saved: submit_quiz_185732.png
+18:57:32 [INFO] ✅ Step 6 completed in 3.36s
+18:57:33 [INFO] ▶️  Step 7: Verify Results
+18:57:33 [INFO] 18:57:33.605 - VERIFY                                              Correct count
+18:57:33 [INFO] 18:57:33.627 - VERIFY                                              Incorrect count
+18:57:33 [INFO] 18:57:33.668 - VERIFY                                              Total time
+18:57:33 [INFO] 18:57:33.690 - VERIFY                                              Performance chart
+18:57:33 [INFO] 18:57:33.710 - VERIFY                                              Time chart
+18:57:33 [INFO] 18:57:33.731 - VERIFY                                              Question analysis
+18:57:33 [INFO] 18:57:33.766 - RESULTS                                             Correct: 2, Incorrect: 3
+18:57:33 [INFO] Captured 1 console messages
+18:57:33 [INFO] 18:57:33.993 - SCREENSHOT                                          Saved: verify_results_185733.png
+18:57:33 [INFO] ✅ Step 7 completed in 0.19s
+18:57:34 [INFO] ▶️  Step 8: Test Responsive
+18:57:35 [INFO] 18:57:35.476 - RESIZE                                              Mobile (375x667)
+18:57:36 [INFO] 18:57:36.602 - SCREENSHOT                                          Saved: responsive_mobile_185736.png
+18:57:36 [INFO] 18:57:36.990 - RESIZE                                              Tablet (768x1024)
+18:57:38 [INFO] 18:57:38.111 - SCREENSHOT                                          Saved: responsive_tablet_185738.png
+18:57:38 [INFO] 18:57:38.497 - RESIZE                                              Desktop (1366x768)
+18:57:39 [INFO] 18:57:39.671 - SCREENSHOT                                          Saved: responsive_desktop_185739.png
+18:57:40 [INFO] Captured 1 console messages
+18:57:40 [INFO] 18:57:40.257 - SCREENSHOT                                          Saved: test_responsive_185740.png
+18:57:40 [INFO] ✅ Step 8 completed in 5.05s
+18:57:41 [INFO] 🎥 Screen recording stopped

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="header">
+                <h1><i class="fas fa-brain"></i> QuizMaster Pro</h1>
+                <p class="subtitle">Test your knowledge across various categories</p>
+            </div>
+            
+            <div class="quiz-setup">
+                <div class="setup-card">
+                    <h2><i class="fas fa-cogs"></i> Quiz Configuration</h2>
+                    
+                    <div class="form-group">
+                        <label for="category"><i class="fas fa-folder"></i> Select Category</label>
+                        <select id="category" class="form-control">
+                            <option value="general">General Knowledge</option>
+                            <option value="science">Science</option>
+                            <option value="history">History</option>
+                            <option value="programming">Programming</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="difficulty"><i class="fas fa-chart-line"></i> Difficulty Level</label>
+                        <div class="difficulty-buttons">
+                            <button class="difficulty-btn active" data-level="easy">Easy</button>
+                            <button class="difficulty-btn" data-level="medium">Medium</button>
+                            <button class="difficulty-btn" data-level="hard">Hard</button>
+                        </div>
+                        <input type="hidden" id="difficulty" value="easy">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="question-count"><i class="fas fa-list-ol"></i> Number of Questions</label>
+                        <input type="range" id="question-count" min="3" max="10" value="5" class="slider">
+                        <div class="slider-value">5 questions</div>
+                    </div>
+                    
+                    <button id="start-quiz-btn" class="btn-primary">
+                        <i class="fas fa-play"></i> Start Quiz
+                    </button>
+                </div>
+                
+                <div class="features-list">
+                    <h3><i class="fas fa-star"></i> Features</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Timed questions with countdown</li>
+                        <li><i class="fas fa-chart-bar"></i> Detailed result analysis</li>
+                        <li><i class="fas fa-mobile-alt"></i> Fully responsive design</li>
+                        <li><i class="fas fa-trophy"></i> Multiple difficulty levels</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <span id="quiz-category" class="badge">General Knowledge</span>
+                    <span id="quiz-difficulty" class="badge difficulty-easy">Easy</span>
+                </div>
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">
+                        Question <span id="current-question">1</span> of <span id="total-questions">5</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quiz-body">
+                <div class="timer-container">
+                    <div class="timer-circle">
+                        <svg width="80" height="80">
+                            <circle class="timer-bg" cx="40" cy="40" r="36"></circle>
+                            <circle class="timer-progress" id="timer-circle" cx="40" cy="40" r="36"></circle>
+                        </svg>
+                        <div class="timer-text" id="timer">30s</div>
+                    </div>
+                </div>
+                
+                <div class="question-container">
+                    <h2 id="question-text">Loading question...</h2>
+                    <div id="options-container" class="options-grid">
+                        <!-- Options will be dynamically added here -->
+                    </div>
+                </div>
+                
+                <div class="navigation-buttons">
+                    <button id="prev-btn" class="btn-secondary" disabled>
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <button id="next-btn" class="btn-primary">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button id="submit-quiz-btn" class="btn-danger">
+                        <i class="fas fa-paper-plane"></i> Submit Quiz
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-header">
+                <h1><i class="fas fa-chart-line"></i> Quiz Results</h1>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <div class="score-text">
+                            <span id="score-percentage">0%</span>
+                            <small>Score</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-summary">
+                <div class="summary-card correct">
+                    <h3><i class="fas fa-check-circle"></i> Correct</h3>
+                    <p id="correct-count">0</p>
+                </div>
+                <div class="summary-card incorrect">
+                    <h3><i class="fas fa-times-circle"></i> Incorrect</h3>
+                    <p id="incorrect-count">0</p>
+                </div>
+                <div class="summary-card time">
+                    <h3><i class="fas fa-clock"></i> Time Spent</h3>
+                    <p id="total-time">0s</p>
+                </div>
+            </div>
+            
+            <div class="charts-container">
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-pie"></i> Performance Breakdown</h3>
+                    <canvas id="performance-chart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-bar"></i> Time per Question</h3>
+                    <canvas id="time-chart"></canvas>
+                </div>
+            </div>
+            
+            <div class="detailed-results">
+                <h3><i class="fas fa-list"></i> Question Analysis</h3>
+                <div id="question-analysis">
+                    <!-- Question analysis will be added here -->
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button id="retake-quiz-btn" class="btn-primary">
+                    <i class="fas fa-redo"></i> Retake Quiz
+                </button>
+                <button id="new-quiz-btn" class="btn-secondary">
+                    <i class="fas fa-home"></i> New Quiz
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
